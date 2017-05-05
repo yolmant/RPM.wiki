@@ -13,7 +13,7 @@ Inside the spec file, format the information on the package using a special synt
      Version:        0.1.0
      Release:        2%{?dist}
      Summary:        the SPEC file
-     License:        ZYL
+     License:        Public License
      URL:            http://github.com/yolmant
      Vendor:         Yolmant
      Source0:        beta
