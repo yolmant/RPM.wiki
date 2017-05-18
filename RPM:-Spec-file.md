@@ -48,6 +48,10 @@ Inside the spec file, format the information on the package using a special synt
     build, it will not be removed. By adding a sh script in %clean section, the directory can be removed after the build 
     process is completed.
 
-##CHROOT
+## CHROOT
 
 is an operation that changes the apparent root directory for the current running process and their children. A program that is run in such a modified environment cannot access files and commands outside that environmental directory tree. This modified environment is called a chroot jail.
+
+## RPM build
+
+![](https://scontent.fsnc1-1.fna.fbcdn.net/v/t31.0-8/18589110_10212134264967260_5258587949272743332_o.jpg?oh=55343a6ff2824c0954ddb81b61cd9606&oe=59B8F426)
