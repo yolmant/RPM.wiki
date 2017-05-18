@@ -47,3 +47,7 @@ Inside the spec file, format the information on the package using a special synt
     area. Lets say for an example, If the application creates a temporary directory structure in /tmp/ as part of its 
     build, it will not be removed. By adding a sh script in %clean section, the directory can be removed after the build 
     process is completed.
+
+##CHROOT
+
+is an operation that changes the apparent root directory for the current running process and their children. A program that is run in such a modified environment cannot access files and commands outside that environmental directory tree. This modified environment is called a chroot jail.
