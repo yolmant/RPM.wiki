@@ -54,4 +54,4 @@ is an operation that changes the apparent root directory for the current running
 
 ## RPM build
 
-![](https://scontent.fsnc1-1.fna.fbcdn.net/v/t31.0-8/18589110_10212134264967260_5258587949272743332_o.jpg?oh=55343a6ff2824c0954ddb81b61cd9606&oe=59B8F426)
+![](https://scontent.xx.fbcdn.net/v/t31.0-8/18517944_10212136592505447_5040569630244755826_o.jpg?oh=d137876ed8388b569edbd92ce21fde98&oe=59A9DEA7)
